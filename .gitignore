@@ -363,3 +363,4 @@ MigrationBackup/
 FodyWeavers.xsd
 /SocialMedia/appsettings.json
 /SocialMedia/appsettings.Development.json
+config.bat
